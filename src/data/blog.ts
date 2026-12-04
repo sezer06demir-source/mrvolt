@@ -1194,6 +1194,68 @@ export const posts: BlogPost[] = [
       { label: "Pursaklar'da Eski Evlerde Topraklama Yok", href: '/rehber/pursaklar-eski-ev-topraklama-yok' },
     ],
   },
+  {
+    slug: 'yenimahalle-sentepe-sigorta-panosu-yenileme',
+    title: "Şentepe'de Eski Sigorta Panosu: Ne Zaman Komple Değişir, Ne Zaman Tek Hat Yeter?",
+    description:
+      "Yenimahalle'nin Şentepe tarafındaki eski apartmanlarda sigorta panosu ne zaman tamamen değişmeli, ne zaman tek bir hattı onarmak yeterli? Sahadan örneklerle. Mr Volt: 0506 254 76 78.",
+    keyword: 'Yenimahalle elektrikçi',
+    date: '2026-12-04',
+    readingMin: 6,
+    excerpt:
+      "Şentepe'deki eski apartmanlarda sıkça gördüğümüz, porselen sigortalı ya da kapasitesi aşılmış panoların ne zaman komple değişmesi gerektiğini, ne zaman tek bir devrenin onarımının yettiğini anlatıyoruz.",
+    intro:
+      "Yenimahalle'de Şentepe tarafına çıktığımız çağrıların çoğu aynı cümleyle başlıyor: \"sigorta sürekli atıyor ama elektrikçi her geldiğinde farklı bir şey söylüyor.\" Sorun genelde sigortanın kendisinde değil, panonun tamamında. 25-30 yıllık apartmanlarda pano o günün ihtiyacına göre kurulmuş, bugünün klima, kombi pompası ve beyaz eşya yüküne göre değil; bu yüzden tek bir sigortayı değiştirmek çoğu zaman belirtiyi gizleyip asıl sorunu saklıyor.",
+    sections: [
+      {
+        h: 'Panoyu komple değiştirmek mi gerekir, tek hattı onarmak mı yeter?',
+        p: [
+          'Kısa cevap: pano eski porselen sigortalıysa ya da içindeki kesici otomatikler orijinal kurulumdan beri hiç büyütülmemişse, tek bir devreyi onarmak genelde geçici bir rahatlama olur. Birkaç ay sonra başka bir hat aynı şikayetle gelir, çünkü pano bütün olarak günün yüküne yetmiyordur.',
+          'Buna karşılık pano zaten otomatik sigortalıysa, kesitler yakın zamanda yenilenmişse ve arıza tek bir noktada (örneğin mutfak hattında) toplanıyorsa, o devreyi açıp onarmak yeterli olur. Biz önce panoyu açıp içindeki sigorta tipini ve kaç gruba bölündüğünü görüyoruz, kararı ona göre veriyoruz.',
+        ],
+      },
+      {
+        h: "Şentepe'nin eski apartmanlarında panoyu zorlayan en büyük yük nedir?",
+        p: [
+          'En çok klima ve kombi sirkülasyon pompası panoyu zorluyor. Bina 90\'lı yıllarda yapılmışken klima diye bir şey yoktu, pano da buna göre tek bir "aydınlatma-priz" grubuyla kurulmuştu; şimdi aynı grup üstüne klima ve kombi pompası da binince grup sürekli aşırı yükten atıyor.',
+          'Geçen ay baktığımız bir dairede salon klimasıyla mutfak fırını aynı 16 amperlik sigortaya bağlıydı; ikisi birlikte çalışınca sigorta kalkıyordu. Klima hattını ayrı bir grup olarak panodan beslediğimizde sorun tamamen bitti, çünkü artık ikisi birbirinin yükünü taşımıyordu.',
+        ],
+      },
+      {
+        h: 'Porselen sigortalı eski pano neden güvenlik riski taşır?',
+        p: [
+          'Porselen sigortalarda tel kalınlığı standarda uymayabilir; bazı dairelerde önceki sakinin yanlış amperli tel taktığını, hatta bazen basit bir bakır telle köprülediğini görüyoruz. Bu durumda sigorta koruma yapmıyor, hat taşıyabileceğinden fazla akım geçse bile atmıyor ve kablo içeriden ısınmaya başlıyor.',
+          'Otomatik sigortaya geçince bu risk ortadan kalkıyor çünkü amper değeri sabit ve fabrikada ayarlı; kimse içine yanlış tel takamıyor. Panoyu değiştirirken kaçak akım rölesini de eklemek, Şentepe\'deki çoğu eski apartmanda halen eksik olan bir koruma.',
+        ],
+      },
+      {
+        h: 'Pano değişimi sırasında daire ne kadar elektriksiz kalır, ne kadar sürer?',
+        p: [
+          'Standart bir daire panosu değişimi, hazırlık doğru yapıldığında birkaç saat içinde biter; biz önce yeni panoyu ve kabloları hazırlıyor, sonra eski panoyu söküp elektriği minimum süre kesiyoruz. Komşu dairelerin ortak hatları varsa onları da önceden kontrol ediyoruz ki sürpriz kesinti olmasın.',
+          'Tek bir devrenin onarımı ise genelde yarım saat ile bir saat arasında bitiyor ve diğer odalar elektriksiz kalmıyor. Hangi yolu seçeceğimize panoyu gördükten sonra karar veriyoruz, telefonda tahmin yürütmüyoruz.',
+        ],
+      },
+      {
+        h: "Şentepe ve çevresinde akşam ya da hafta sonu arıza için ne yapmalı?",
+        p: [
+          'Panonun tamamen elektriksiz kaldığı ya da ana şalterin attığı durumlar beklemeye gelmez; telefon her zaman açık, 0506 254 76 78\'den arayıp durumu kısaca anlatmanız yeterli. Hangi sigortanın attığını, kaç kez attığını söylerseniz yanımıza doğru malzemeyi alıp geliyoruz.',
+          'Acil olmayan ama "bir ara baksak" dediğiniz eski panolar için de aynı numaradan randevu alabilirsiniz; biz genelde önce panoyu gözle ve ölçümle değerlendirip komple değişim mi, tek hat onarımı mı gerektiğini net olarak söylüyoruz.',
+        ],
+      },
+    ],
+    faq: [
+      { q: "Şentepe'de sigorta panom sık sık atıyor, komple mi değiştirmeliyim?", a: "Pano porselen sigortalıysa ya da yıllardır aynı gruplamadaysa, çoğu zaman tek hattı onarmak geçici kalır. Panoyu açıp sigorta tipini ve grup sayısını görmeden kesin karar vermeyiz." },
+      { q: "Porselen sigortalı pano gerçekten tehlikeli mi?", a: "Evet, çünkü içine standart dışı tel takılmış olabilir ve bu durumda sigorta koruma görevini yapmaz. Otomatik sigortaya geçmek bu riski ortadan kaldırır." },
+      { q: "Klima taktıracağım, mevcut panom yetecek mi?", a: "Bunu panoyu görmeden söylemek doğru olmaz. Mevcut grupların yükünü kontrol edip klima için ayrı bir hat gerekiyorsa onu panodan ayrı besliyoruz." },
+      { q: "Pano değişimi sırasında evin tamamı uzun süre elektriksiz kalır mı?", a: "Hazırlık önceden yapıldığında birkaç saat içinde bitiyor, biz işe başlamadan malzemeyi hazırlayıp kesinti süresini en aza indiriyoruz." },
+    ],
+    related: [
+      { label: 'Yenimahalle Elektrikçi', href: '/hizmet-bolgeleri/yenimahalle' },
+      { label: 'Sigorta ve Pano İşleri', href: '/hizmetler/sigorta-pano' },
+      { label: 'Elektrik Tesisatı İşleri', href: '/hizmetler/elektrik-tesisati' },
+      { label: "Sincan'da Pano ve Sigorta Tamiri", href: '/rehber/sincan-pano-sigorta-tamiri-kalkmayan-sigorta' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
