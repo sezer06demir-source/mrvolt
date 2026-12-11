@@ -1256,6 +1256,68 @@ export const posts: BlogPost[] = [
       { label: "Sincan'da Pano ve Sigorta Tamiri", href: '/rehber/sincan-pano-sigorta-tamiri-kalkmayan-sigorta' },
     ],
   },
+  {
+    slug: 'kecioren-dukkan-isyeri-elektrigi-pano-vitrin',
+    title: "Keçiören'de Dükkân ve İş Yeri Elektriği: Vitrin Aydınlatması, Soğutma Dolabı ve Pano Yükü",
+    description:
+      "Keçiören'in cadde üstü dükkânlarında vitrin LED'i, soğutma dolabı ve kasa cihazları aynı sigortaya binince neler oluyor? Etlik ve Aktepe'den sahadan örneklerle. Mr Volt: 0506 254 76 78.",
+    keyword: 'Keçiören iş yeri elektrikçisi',
+    date: '2026-12-11',
+    readingMin: 6,
+    excerpt:
+      "Keçiören'deki dükkân ve küçük işyerlerinde vitrin aydınlatması, soğutma dolabı ve kasa cihazlarının aynı hatta binmesinden kaynaklanan arızaları ve doğru pano düzenini anlatıyoruz.",
+    intro:
+      "Keçiören'de Etlik ve Aktepe tarafındaki cadde üstü dükkânlara çıktığımız çağrıların ortak noktası genelde aynı: dükkân açıldığında elektrik tesisatı dükkânın o günkü ihtiyacına göre çekilmiş, ama yıllar içinde vitrin LED'i, soğutma dolabı, kasa yazıcısı ve klima üst üste eklenmiş. Esnaf bize çoğu zaman \"sigorta müşteri doluyken atıyor\" diye geliyor; bu cümle tek başına bile panonun artık o dükkânın yükünü taşıyamadığını gösteriyor.",
+    sections: [
+      {
+        h: 'Dükkânda sigorta neden hep en kalabalık saatte atıyor?',
+        p: [
+          "Kısa cevap: o saatte dükkândaki cihazların toplam çektiği akım, sigortanın taşıyabileceği sınıra en yakın olduğu an oluyor. Vitrin aydınlatması, soğutma dolabının kompresörü ve klima aynı anda devredeyken yeni bir cihaz (fön, ısıtıcı, kahve makinesi) devreye girdiğinde sigorta son damlayı görüp atıyor.",
+          "Sancaktepe'de baktığımız bir giyim mağazasında vitrin spotları, kasa bölgesi ve deneme kabini aydınlatması tek bir 16 amperlik sigortaya bağlıydı; öğleden sonra müşteri artınca kabin kapısı ışığı devreye girdiği anda sigorta kalkıyordu. Vitrini ayrı bir gruba aldığımızda sorun bitti, çünkü artık tek bir hat tüm mağazanın aydınlatmasını taşımıyordu.",
+        ],
+      },
+      {
+        h: 'Soğutma dolabı ve kompresörlü cihazlar panoyu nasıl zorlar?',
+        p: [
+          "Soğutma dolabı ve benzeri kompresörlü cihazlar çalışırken normalden kısa bir süre daha yüksek akım çeker; buna devreye giriş akımı denir ve sigorta bunu hesaba katacak şekilde seçilmelidir. Bu cihaz, aydınlatma gibi sabit yüklü bir hatla aynı sigortaya bağlanırsa, kompresör her devreye girdiğinde hat gereğinden fazla zorlanır.",
+          "Kalaba'daki bir büfede soğutma dolabı ile vitrin LED'i aynı hattaydı; dolap her çalıştığında ışıklar bir an kısılıyor, bazen sigorta kalkıyordu. Dolabı kendi ayrı hattına aldık, vitrini başka bir gruba bağladık; ikisi birbirinin yükünü taşımayınca ikisi de sorunsuz çalışmaya başladı.",
+        ],
+      },
+      {
+        h: "Vitrin LED'i sık sık yanmıyorsa sebep gerçekten LED mi, sürücü mü?",
+        p: [
+          "Genelde sebep LED'in kendisi değil, sürücüdür (trafo). Ucuz ya da güçsüz seçilmiş bir sürücü, bağlı LED şeridin gerçek yükünü taşıyamayınca ısınır ve zamanla arızalanır; bu yüzden her değişimde aynı sorun tekrarlanır. Doğru yapılan iş, şeridin toplam wattına göre sürücüyü yeniden hesaplamaktır.",
+          "Aktepe'deki bir eczanede vitrin LED'i üç ayda bir yanıyordu; baktığımızda sürücü şeridin gerçek gücünün yarısı kapasiteyle seçilmişti. Sürücüyü doğru güçle değiştirdikten sonra aynı sorun bir daha tekrarlanmadı.",
+        ],
+      },
+      {
+        h: "İş yerinde kaçak akım rölesi gerçekten gerekli mi?",
+        p: [
+          "Evet, hatta konuttan daha kritik olabilir; çünkü iş yerlerinde nemli temizlik, su ile çalışan cihazlar ve sık fiş takıp çıkarma daha yoğun olur. 30 mA'lik bir röle, ıslak zeminde oluşabilecek bir kaçağı insana ulaşmadan kesiyor ve bu can güvenliği meselesi.",
+          "Güçlükaya'da bir kuaförde su ve priz aynı duvarda yakın mesafedeydi, röle yoktu; panoya uygun röleyi kurup test butonunu da gösterdik. Esnafın çoğu bu küçük parçanın ne işe yaradığını bilmediği için, kurulumdan sonra ayda bir test etmesini öneriyoruz.",
+        ],
+      },
+      {
+        h: "Dükkân panosu düzenlenirken esnafın işi ne kadar durur?",
+        p: [
+          "Mevcut panoyu yeni gruplara ayırmak, hazırlık önceden yapıldığında genelde bir iki saat içinde biter ve bunu çoğu zaman esnafın uygun olduğu, müşterinin az olduğu bir saate denk getiriyoruz. Vitrin ve soğutma dolabı gibi kesintisiz kalması gereken hatları en son kesip en önce bağlıyoruz.",
+          "Acil bir arıza durumunda ise bekletmiyoruz; 0506 254 76 78'den arayıp hangi cihazın çalışırken sigortanın attığını söylerseniz, yanımıza doğru malzemeyi alıp geliyoruz ve işinizi fazla aksatmadan çözüyoruz.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Keçiören'de dükkânımda sigorta sadece müşteri çokken atıyor, sebebi ne olabilir?", a: "Genelde o saatte dükkândaki cihazların toplam yükü sigortanın sınırına yaklaşıyordur. Vitrin, soğutma dolabı ve aydınlatmayı ayrı gruplara böldüğümüzde bu sorun büyük ölçüde çözülüyor." },
+      { q: "Vitrin LED'im sık sık bozuluyor, LED'i mi değiştirmeliyim?", a: "Çoğu zaman sorun LED'de değil, gücü yetersiz seçilmiş sürücüdedir. Şeridin toplam wattına uygun sürücüyle değiştirince sorun genelde tekrarlamıyor." },
+      { q: "İş yerime kaçak akım rölesi takmak gerekli mi, maliyetli mi?", a: "Gerekli, özellikle nemli temizlik ve su yakınında çalışılan yerlerde can güvenliği için önemli. Panonuza uygun 30 mA'lik röleyi kurup test ederek teslim ediyoruz." },
+      { q: "Pano düzenlemesi sırasında dükkân kapanır mı?", a: "Kapanmıyor, sadece iş sırasında ilgili hatlar kısa süreli kesiliyor. Vitrin ve soğutma gibi kesintisiz kalması gereken hatları önceden planlayıp en kısa sürede bağlıyoruz." },
+    ],
+    related: [
+      { label: 'Keçiören Elektrikçi', href: '/hizmet-bolgeleri/kecioren' },
+      { label: 'Ev ve İş Yeri Elektriği', href: '/hizmetler/ev-isyeri-elektrigi' },
+      { label: 'Sigorta ve Pano İşleri', href: '/hizmetler/sigorta-pano' },
+      { label: "Keçiören'de Avize ve Spot Montajı", href: '/rehber/avize-spot-montaji-kecioren-eski-bina' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {

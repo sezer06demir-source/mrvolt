@@ -20,7 +20,7 @@ export const keywords: Keyword[] = [
   { term: 'elektrik arıza Ankara', target: '/hizmetler/elektrik-ariza-tespiti', coveredBy: [] },
   { term: 'kaçak akım rölesi Ankara', target: '/hizmetler/kacak-akim-rolesi', coveredBy: ['kacak-akim-rolesi-nedir-neden-atar'] },
   { term: 'sigorta atması Ankara', target: '/hizmetler/sigorta-pano', coveredBy: ['sigorta-neden-atar-ne-yapmali'] },
-  { term: 'Keçiören elektrikçi', target: '/hizmet-bolgeleri/kecioren', coveredBy: ['avize-spot-montaji-kecioren-eski-bina'] },
+  { term: 'Keçiören elektrikçi', target: '/hizmet-bolgeleri/kecioren', coveredBy: ['avize-spot-montaji-kecioren-eski-bina', 'kecioren-dukkan-isyeri-elektrigi-pano-vitrin'] },
   { term: 'Yenimahalle elektrikçi', target: '/hizmet-bolgeleri/yenimahalle', coveredBy: ['priz-isinmasi-notr-hatti-kopmasi-yenimahalle', 'yenimahalle-sentepe-sigorta-panosu-yenileme'] },
   { term: 'Mamak elektrikçi', target: '/hizmet-bolgeleri/mamak', coveredBy: ['serit-led-spot-aydinlatma-mamak'] },
   { term: 'Kahramankazan elektrikçi', target: '/hizmet-bolgeleri/kahramankazan', coveredBy: ['kahramankazan-jenerator-ups-kis-kesintisi'] },
