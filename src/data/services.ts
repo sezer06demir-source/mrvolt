@@ -177,7 +177,7 @@ export const services: Service[] = [
       'Daire ve site elektriği',
       'Mağaza, ofis ve dükkân elektriği',
       'Atölye ve iş yeri pano-hat işleri',
-      'Periyodik bakım ve güvenlik kontrolü',
+      'Düzenli bakım ve güvenlik kontrolü',
     ],
     body: [
       'İş yerlerinde elektrik arızası çoğu zaman doğrudan gelir kaybı demektir; bu yüzden buralarda hız ve planlama önemlidir. Vitrin ve tabela aydınlatması, yazarkasa ve cihazlar için ayrı hatlar, yük çeken ekipmanların dengeli dağıtılması gibi konularda işinizi aksatmayacak şekilde, mümkünse mesai dışına denk getirerek çalışırız.',
@@ -185,7 +185,7 @@ export const services: Service[] = [
     ],
     faq: [
       { q: 'İş yerimin elektriğini mesai dışında yapabilir misiniz?', a: 'Evet, iş yerlerinde çoğu zaman akşam ya da hafta sonunu tercih ediyoruz ki işinizi aksatmayalım.' },
-      { q: 'Periyodik bakım veriyor musunuz?', a: 'Veriyoruz. Pano, kaçak akım ve genel hat kontrolünü kapsayan düzenli bakımla arızaları önceden yakalıyoruz.' },
+      { q: 'Düzenli bakım veriyor musunuz?', a: 'Veriyoruz. Pano, kaçak akım ve genel hat kontrolünü kapsayan düzenli bakımla arızaları önceden yakalıyoruz.' },
     ],
     seoTitle: 'Ev ve İş Yeri Elektrikçisi Ankara | Mr Volt',
     seoDescription:

@@ -406,7 +406,7 @@ export const posts: BlogPost[] = [
     slug: 'sincan-fatih-eski-ev-priz-anahtar-degisimi',
     title: 'Sincan Fatih’te Eski Evlerde Priz ve Anahtar: Basit Değişim mi, Hat Sorunu mu?',
     description:
-      'Sincan Fatih Mahallesi’ndeki eski evlerde sallanan priz, çıtırtı yapan anahtar ve kararmış kapak ne anlatır? Ne zaman sadece değişim, ne zaman hat onarımı gerekir? Mr Volt: 0506 254 76 78.',
+      'Sincan Fatih Mahallesi’ndeki eski evlerde sallanan priz, çıtırtı yapan anahtar ve kararmış kapak ne anlatır? Ne zaman sadece değişim, ne zaman hat tamiri gerekir? Mr Volt: 0506 254 76 78.',
     keyword: 'Sincan Fatih elektrikçi',
     date: '2026-10-09',
     readingMin: 5,
@@ -419,7 +419,7 @@ export const posts: BlogPost[] = [
         h: 'Sallanan priz neden tehlikeli?',
         p: [
           'Sallanan priz, duvardaki kasaya düzgün oturmamış ya da vidaları boşalmış prizdir. Fişi her takıp çıkardığınızda içerideki kablo uçları da oynar. Uç oynadıkça bağlantı gevşer, gevşek bağlantı ısınır.',
-          'Fatih’teki eski evlerde kasa çoğu zaman yıllar içinde kırılmış ya da sıva dökülmüş oluyor. Prizi yeniden sabitlemek için önce kasayı onarıyoruz; aksi halde yeni priz de birkaç ayda yine sallanır.',
+          'Fatih’teki eski evlerde kasa çoğu zaman yıllar içinde kırılmış ya da sıva dökülmüş oluyor. Prizi yeniden sabitlemek için önce kasayı tamir ediyoruz; aksi halde yeni priz de birkaç ayda yine sallanır.',
         ],
       },
       {
@@ -444,7 +444,7 @@ export const posts: BlogPost[] = [
         ],
       },
       {
-        h: 'Ne zaman değişim, ne zaman hat onarımı?',
+        h: 'Ne zaman değişim, ne zaman hat tamiri?',
         p: [
           'Kısaca şöyle ayırıyoruz: tek bir prizde ya da anahtarda sorun var, kablo uçları sağlamsa değişim yeterli. Aynı odada birkaç noktada ısınma, kararma ya da çıtırtı varsa sorun o hattın kendisindedir. Bütün evde benzer belirtiler varsa tesisatın genel durumuna bakmak gerekir.',
           'Mr Volt olarak Sincan Fatih dahil Ankara genelinde aynı gün geliyoruz. Haftanın 7 günü 08:00–23:00 arası 0506 254 76 78’den ulaşabilirsiniz. Önce kapağı açıp gösteriyor, keşif sonrası net fiyatı söylüyor, onayınızla işe başlıyoruz.',
@@ -682,7 +682,7 @@ export const posts: BlogPost[] = [
       {
         h: 'Batıkent’te bu tür çağrılarda ne yapıyoruz?',
         p: [
-          'Önce sayacı ve panoyu birlikte izleyerek genel bir kaçak var mı yok mu belirliyoruz. Varsa hatları tek tek ayırıp pens ampermetreyle hangi grupta olduğunu buluyoruz; sonra o gruptaki cihazları ve bağlantı noktalarını kontrol ediyoruz. Kaynak bir cihazsa söylüyoruz, bir hatsa o bölümü onarıp yeniden ölçerek kaçağın bittiğini gösteriyoruz.',
+          'Önce sayacı ve panoyu birlikte izleyerek genel bir kaçak var mı yok mu belirliyoruz. Varsa hatları tek tek ayırıp pens ampermetreyle hangi grupta olduğunu buluyoruz; sonra o gruptaki cihazları ve bağlantı noktalarını kontrol ediyoruz. Kaynak bir cihazsa söylüyoruz, bir hatsa o bölümü tamir edip yeniden ölçerek kaçağın bittiğini gösteriyoruz.',
           'Mr Volt olarak Batıkent dahil Yenimahalle’nin tüm mahallelerine ve Ankara geneline aynı gün geliyoruz. Haftanın 7 günü 08:00–23:00 arası 0506 254 76 78’den ulaşabilirsiniz. Önce ölçüyor, keşif sonrası net fiyatı söylüyor, onayınızla işe başlıyoruz.',
         ],
       },
@@ -809,7 +809,7 @@ export const posts: BlogPost[] = [
       {
         h: 'Jeneratörü doğrudan prize takmak neden risklidir?',
         p: [
-          'Jeneratörü uzatma kablosuyla prizden eve vermek hem sizi hem şebekeyi riske atar; şebeke geri geldiği anda jeneratörün ürettiği gerilimle şehir hattının gerilimi çakışabilir, bu da jeneratöre, evdeki cihazlara ya da hattı onarmaya çalışan bir ekibe zarar verebilir. Bunun doğru çözümü ATF (otomatik transfer şalteri) ya da el ile çevrilen bir geçiş şalteridir; bu şalter şebeke ile jeneratörü aynı anda hiçbir zaman panoya bağlamaz.',
+          'Jeneratörü uzatma kablosuyla prizden eve vermek hem sizi hem şebekeyi riske atar; şebeke geri geldiği anda jeneratörün ürettiği gerilimle şehir hattının gerilimi çakışabilir, bu da jeneratöre, evdeki cihazlara ya da hattı tamir etmeye çalışan bir ekibe zarar verebilir. Bunun doğru çözümü ATF (otomatik transfer şalteri) ya da el ile çevrilen bir geçiş şalteridir; bu şalter şebeke ile jeneratörü aynı anda hiçbir zaman panoya bağlamaz.',
           'Fatih ve Çakırlar taraflarında kurulum yaptığımız evlerde panoya bu geçiş şalterini ekliyor, jeneratörün hangi hatları besleyeceğini (ısıtma, aydınlatma, pompa gibi öncelikli devreleri) birlikte belirliyoruz. Jeneratör evin tüm yükünü kaldıramayabileceği için öncelikli hatları ayırmak, kesinti anında gerçekten işinize yarayacak bir kurulum sağlar.',
         ],
       },
@@ -1134,22 +1134,22 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'golbasi-eski-tesisat-yenileme',
-    title: "Gölbaşı'da Eski Evlerde Elektrik Tesisatı: Tam Yenileme mi, Kısmi Onarım mı?",
+    title: "Gölbaşı'da Eski Evlerde Elektrik Tesisatı: Tam Yenileme mi, Kısmi Tamir mı?",
     description:
-      "Gölbaşı'nın eski müstakil evlerinde tesisat ne zaman tamamen değişmeli, ne zaman kısmi onarım yeter? Karagedik, Oğulbey ve İncek'ten sahadan örneklerle. Mr Volt: 0506 254 76 78.",
+      "Gölbaşı'nın eski müstakil evlerinde tesisat ne zaman tamamen değişmeli, ne zaman kısmi tamir yeter? Karagedik, Oğulbey ve İncek'ten sahadan örneklerle. Mr Volt: 0506 254 76 78.",
     keyword: 'Gölbaşı elektrikçi',
     date: '2026-11-27',
     readingMin: 6,
     excerpt:
-      "Gölbaşı'nda özellikle Karagedik ve Oğulbey tarafındaki eski müstakil evlerde tesisatın ne zaman tamamen yenilenmesi, ne zaman sadece sorunlu kısmın onarılması gerektiğini sahadan örneklerle anlatıyoruz.",
+      "Gölbaşı'nda özellikle Karagedik ve Oğulbey tarafındaki eski müstakil evlerde tesisatın ne zaman tamamen yenilenmesi, ne zaman sadece sorunlu kısmın tamir edilmesi gerektiğini sahadan örneklerle anlatıyoruz.",
     intro:
       "Gölbaşı'nda baktığımız evlerin önemli bir kısmı iki uçta toplanıyor: bir yanda İncek tarafının yeni villaları, bir yanda Karagedik ve Oğulbey gibi eski köy dokusundan gelen müstakil evler. İkisinin tesisat ömrü ve sorunları birbirinden çok farklı oluyor. Müşteri çoğu zaman bize “tesisatı baştan mı yapalım, yoksa sorunlu yeri mi düzeltelim” diye soruyor; doğru cevap, evin yaşına, kablo cinsine ve daha önce kaç kez elden geçtiğine bakmadan verilemez.",
     sections: [
       {
-        h: "Tesisatı tamamen değiştirmek mi gerekir, kısmi onarım mı yeter?",
+        h: "Tesisatı tamamen değiştirmek mi gerekir, kısmi tamir mı yeter?",
         p: [
-          "Kısa cevap: tesisatın büyük kısmı tek bir dönemde çekilmişse ve o dönemden beri hiç elden geçmemişse, tek bir noktayı onarmak genelde kalıcı çözüm olmuyor. Bir hatta sorun çıkaran yalıtım yorgunluğu, genelde aynı dönemde döşenmiş diğer hatlarda da vardır; sadece henüz belirti vermemiştir.",
-          "Buna karşılık tesisat zaten birkaç kez elden geçmiş, kablo kesitleri güncel standartlara yakınsa ve sorun tek bir noktada (mesela nemden etkilenmiş bir priz hattında) toplanıyorsa, o bölgeyi açıp onarmak yeterli olur. Her evi aynı kalıba koymuyoruz, önce panoyu ve birkaç örnek hattı açıp durumu görüyoruz.",
+          "Kısa cevap: tesisatın büyük kısmı tek bir dönemde çekilmişse ve o dönemden beri hiç elden geçmemişse, tek bir noktayı tamir etmek genelde kalıcı çözüm olmuyor. Bir hatta sorun çıkaran yalıtım yorgunluğu, genelde aynı dönemde döşenmiş diğer hatlarda da vardır; sadece henüz belirti vermemiştir.",
+          "Buna karşılık tesisat zaten birkaç kez elden geçmiş, kablo kesitleri güncel standartlara yakınsa ve sorun tek bir noktada (mesela nemden etkilenmiş bir priz hattında) toplanıyorsa, o bölgeyi açıp tamir etmek yeterli olur. Her evi aynı kalıba koymuyoruz, önce panoyu ve birkaç örnek hattı açıp durumu görüyoruz.",
         ],
       },
       {
@@ -1177,12 +1177,12 @@ export const posts: BlogPost[] = [
         h: "Tam yenileme sırasında ev ne kadar karışır, ne kadar sürer?",
         p: [
           "Müstakil bir evde tam tesisat yenileme, oda sayısına göre değişmekle birlikte genelde birkaç güne yayılan bir iş. Duvarlarda kanal açılması gerektiği için sıva ve boya tazelemesi kaçınılmaz oluyor; biz işe başlamadan önce hangi duvarların açılacağını müşteriyle birlikte işaretliyoruz ki sürpriz olmasın.",
-          "Kısmi onarımda ise durum çok daha az rahatsız edici; sorunlu hattı taşıyan duvar veya tavan bölümü açılır, kablo değişir, kapatılır. Taşpınar ve Hacılar taraflarında yaptığımız kısmi onarımların çoğu bir gün içinde, evin geri kalanı hiç etkilenmeden bitiyor.",
+          "Kısmi tamirde ise durum çok daha az rahatsız edici; sorunlu hattı taşıyan duvar veya tavan bölümü açılır, kablo değişir, kapatılır. Taşpınar ve Hacılar taraflarında yaptığımız kısmi tamirlerin çoğu bir gün içinde, evin geri kalanı hiç etkilenmeden bitiyor.",
         ],
       },
     ],
     faq: [
-      { q: "Gölbaşı'da eski bir evde tesisat ne zaman tamamen değişmeli?", a: "Tesisatın büyük kısmı tek dönemde çekilmiş ve hiç elden geçmemişse, tek noktayı onarmak kalıcı çözüm olmaz; o durumda tam yenileme daha doğrudur. Panoyu ve birkaç örnek hattı açıp karar veriyoruz." },
+      { q: "Gölbaşı'da eski bir evde tesisat ne zaman tamamen değişmeli?", a: "Tesisatın büyük kısmı tek dönemde çekilmiş ve hiç elden geçmemişse, tek noktayı tamir etmek kalıcı çözüm olmaz; o durumda tam yenileme daha doğrudur. Panoyu ve birkaç örnek hattı açıp karar veriyoruz." },
       { q: "Sigorta sık atıyor, bu tesisatın yenilenmesi gerektiği anlamına mı gelir?", a: "Her zaman değil. Bazen tek bir hattın aşırı yüklenmesi ya da nemlenmiş bir noktadır; sebebi ölçmeden tüm tesisatı değiştirmeye gerek olmayabilir." },
       { q: "Tesisat yenileme sırasında duvarlar kırılır mı?", a: "Kablo kanalı duvar veya tavan içinden geçtiği için evet, ilgili bölümler açılır ve iş bitince kapatılır. Hangi duvarların açılacağını işe başlamadan önce birlikte belirliyoruz." },
       { q: "Villa tesisatı ile eski müstakil ev tesisatı aynı mı değerlendirilir?", a: "Hayır. Yeni villalarda kesitler ve pano dağılımı genelde doğru kurulmuş olur, kontrol ve ek koruma öne çıkar; eski müstakil evlerde ise kesit yetersizliği ve alüminyum kablo gibi köklü sorunlar daha sık görülür." },
