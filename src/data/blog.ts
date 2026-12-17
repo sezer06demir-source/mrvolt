@@ -1203,7 +1203,7 @@ export const posts: BlogPost[] = [
     date: '2026-12-04',
     readingMin: 6,
     excerpt:
-      "Şentepe'deki eski apartmanlarda sıkça gördüğümüz, porselen sigortalı ya da kapasitesi aşılmış panoların ne zaman komple değişmesi gerektiğini, ne zaman tek bir devrenin onarımının yettiğini anlatıyoruz.",
+      "Şentepe'deki eski apartmanlarda sıkça gördüğümüz, porselen sigortalı ya da kapasitesi aşılmış panoların ne zaman komple değişmesi gerektiğini, ne zaman tek bir devrenin tamirinın yettiğini anlatıyoruz.",
     intro:
       "Yenimahalle'de Şentepe tarafına çıktığımız çağrıların çoğu aynı cümleyle başlıyor: \"sigorta sürekli atıyor ama elektrikçi her geldiğinde farklı bir şey söylüyor.\" Sorun genelde sigortanın kendisinde değil, panonun tamamında. 25-30 yıllık apartmanlarda pano o günün ihtiyacına göre kurulmuş, bugünün klima, kombi pompası ve beyaz eşya yüküne göre değil; bu yüzden tek bir sigortayı değiştirmek çoğu zaman belirtiyi gizleyip asıl sorunu saklıyor.",
     sections: [
@@ -1232,14 +1232,14 @@ export const posts: BlogPost[] = [
         h: 'Pano değişimi sırasında daire ne kadar elektriksiz kalır, ne kadar sürer?',
         p: [
           'Standart bir daire panosu değişimi, hazırlık doğru yapıldığında birkaç saat içinde biter; biz önce yeni panoyu ve kabloları hazırlıyor, sonra eski panoyu söküp elektriği minimum süre kesiyoruz. Komşu dairelerin ortak hatları varsa onları da önceden kontrol ediyoruz ki sürpriz kesinti olmasın.',
-          'Tek bir devrenin onarımı ise genelde yarım saat ile bir saat arasında bitiyor ve diğer odalar elektriksiz kalmıyor. Hangi yolu seçeceğimize panoyu gördükten sonra karar veriyoruz, telefonda tahmin yürütmüyoruz.',
+          'Tek bir devrenin tamiri ise genelde yarım saat ile bir saat arasında bitiyor ve diğer odalar elektriksiz kalmıyor. Hangi yolu seçeceğimize panoyu gördükten sonra karar veriyoruz, telefonda tahmin yürütmüyoruz.',
         ],
       },
       {
         h: "Şentepe ve çevresinde akşam ya da hafta sonu arıza için ne yapmalı?",
         p: [
           'Panonun tamamen elektriksiz kaldığı ya da ana şalterin attığı durumlar beklemeye gelmez; telefon her zaman açık, 0506 254 76 78\'den arayıp durumu kısaca anlatmanız yeterli. Hangi sigortanın attığını, kaç kez attığını söylerseniz yanımıza doğru malzemeyi alıp geliyoruz.',
-          'Acil olmayan ama "bir ara baksak" dediğiniz eski panolar için de aynı numaradan randevu alabilirsiniz; biz genelde önce panoyu gözle ve ölçümle değerlendirip komple değişim mi, tek hat onarımı mı gerektiğini net olarak söylüyoruz.',
+          'Acil olmayan ama "bir ara baksak" dediğiniz eski panolar için de aynı numaradan randevu alabilirsiniz; biz genelde önce panoyu gözle ve ölçümle değerlendirip komple değişim mi, tek hat tamiri mı gerektiğini net olarak söylüyoruz.',
         ],
       },
     ],
