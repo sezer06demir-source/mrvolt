@@ -1198,7 +1198,7 @@ export const posts: BlogPost[] = [
     slug: 'yenimahalle-sentepe-sigorta-panosu-yenileme',
     title: "Şentepe'de Eski Sigorta Panosu: Ne Zaman Komple Değişir, Ne Zaman Tek Hat Yeter?",
     description:
-      "Yenimahalle'nin Şentepe tarafındaki eski apartmanlarda sigorta panosu ne zaman tamamen değişmeli, ne zaman tek bir hattı onarmak yeterli? Sahadan örneklerle. Mr Volt: 0506 254 76 78.",
+      "Yenimahalle'nin Şentepe tarafındaki eski apartmanlarda sigorta panosu ne zaman tamamen değişmeli, ne zaman tek bir hattı tamir etmek yeterli? Sahadan örneklerle. Mr Volt: 0506 254 76 78.",
     keyword: 'Yenimahalle elektrikçi',
     date: '2026-12-04',
     readingMin: 6,
@@ -1208,10 +1208,10 @@ export const posts: BlogPost[] = [
       "Yenimahalle'de Şentepe tarafına çıktığımız çağrıların çoğu aynı cümleyle başlıyor: \"sigorta sürekli atıyor ama elektrikçi her geldiğinde farklı bir şey söylüyor.\" Sorun genelde sigortanın kendisinde değil, panonun tamamında. 25-30 yıllık apartmanlarda pano o günün ihtiyacına göre kurulmuş, bugünün klima, kombi pompası ve beyaz eşya yüküne göre değil; bu yüzden tek bir sigortayı değiştirmek çoğu zaman belirtiyi gizleyip asıl sorunu saklıyor.",
     sections: [
       {
-        h: 'Panoyu komple değiştirmek mi gerekir, tek hattı onarmak mı yeter?',
+        h: 'Panoyu komple değiştirmek mi gerekir, tek hattı tamir etmek mı yeter?',
         p: [
-          'Kısa cevap: pano eski porselen sigortalıysa ya da içindeki kesici otomatikler orijinal kurulumdan beri hiç büyütülmemişse, tek bir devreyi onarmak genelde geçici bir rahatlama olur. Birkaç ay sonra başka bir hat aynı şikayetle gelir, çünkü pano bütün olarak günün yüküne yetmiyordur.',
-          'Buna karşılık pano zaten otomatik sigortalıysa, kesitler yakın zamanda yenilenmişse ve arıza tek bir noktada (örneğin mutfak hattında) toplanıyorsa, o devreyi açıp onarmak yeterli olur. Biz önce panoyu açıp içindeki sigorta tipini ve kaç gruba bölündüğünü görüyoruz, kararı ona göre veriyoruz.',
+          'Kısa cevap: pano eski porselen sigortalıysa ya da içindeki kesici otomatikler orijinal kurulumdan beri hiç büyütülmemişse, tek bir devreyi tamir etmek genelde geçici bir rahatlama olur. Birkaç ay sonra başka bir hat aynı şikayetle gelir, çünkü pano bütün olarak günün yüküne yetmiyordur.',
+          'Buna karşılık pano zaten otomatik sigortalıysa, kesitler yakın zamanda yenilenmişse ve arıza tek bir noktada (örneğin mutfak hattında) toplanıyorsa, o devreyi açıp tamir etmek yeterli olur. Biz önce panoyu açıp içindeki sigorta tipini ve kaç gruba bölündüğünü görüyoruz, kararı ona göre veriyoruz.',
         ],
       },
       {
@@ -1244,7 +1244,7 @@ export const posts: BlogPost[] = [
       },
     ],
     faq: [
-      { q: "Şentepe'de sigorta panom sık sık atıyor, komple mi değiştirmeliyim?", a: "Pano porselen sigortalıysa ya da yıllardır aynı gruplamadaysa, çoğu zaman tek hattı onarmak geçici kalır. Panoyu açıp sigorta tipini ve grup sayısını görmeden kesin karar vermeyiz." },
+      { q: "Şentepe'de sigorta panom sık sık atıyor, komple mi değiştirmeliyim?", a: "Pano porselen sigortalıysa ya da yıllardır aynı gruplamadaysa, çoğu zaman tek hattı tamir etmek geçici kalır. Panoyu açıp sigorta tipini ve grup sayısını görmeden kesin karar vermeyiz." },
       { q: "Porselen sigortalı pano gerçekten tehlikeli mi?", a: "Evet, çünkü içine standart dışı tel takılmış olabilir ve bu durumda sigorta koruma görevini yapmaz. Otomatik sigortaya geçmek bu riski ortadan kaldırır." },
       { q: "Klima taktıracağım, mevcut panom yetecek mi?", a: "Bunu panoyu görmeden söylemek doğru olmaz. Mevcut grupların yükünü kontrol edip klima için ayrı bir hat gerekiyorsa onu panodan ayrı besliyoruz." },
       { q: "Pano değişimi sırasında evin tamamı uzun süre elektriksiz kalır mı?", a: "Hazırlık önceden yapıldığında birkaç saat içinde bitiyor, biz işe başlamadan malzemeyi hazırlayıp kesinti süresini en aza indiriyoruz." },
