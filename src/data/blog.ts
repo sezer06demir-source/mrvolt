@@ -1318,6 +1318,69 @@ export const posts: BlogPost[] = [
       { label: "Keçiören'de Avize ve Spot Montajı", href: '/rehber/avize-spot-montaji-kecioren-eski-bina' },
     ],
   },
+  {
+    slug: 'cayyolu-umitkoy-apartman-ortak-alan-elektrik-arizasi',
+    title: "Çayyolu ve Ümitköy'de Apartman Ortak Alanı Elektrik Arızası: Kat Lambası, Fotosel ve Ortak Pano",
+    description:
+      "Çayyolu ve Ümitköy'deki sitelerde giriş ışığı yanmıyor, fotosel erken sönüyor ya da ortak panoda röle atıyorsa sebebi genelde aynı birkaç noktadan çıkıyor. Mr Volt: 0506 254 76 78.",
+    keyword: 'Çayyolu elektrikçi',
+    date: '2026-12-18',
+    readingMin: 6,
+    excerpt:
+      "Çayyolu ve Ümitköy'deki apartman ve sitelerde ortak alan aydınlatmasının sık yaşadığı üç arızayı -kat lambası, fotosel ve ortak pano- sahadan örneklerle anlatıyoruz.",
+    intro:
+      "Çayyolu ve Ümitköy tarafında çoğu bina ya yeni bir site ya da orta yaşlı bir apartman; ikisinde de merdiven, giriş ve otopark gibi ortak alanların elektriği kat maliklerinin değil yönetimin sorunu oluyor. Buraya gelen çağrıların ortak noktası şu: sorun dairenin içinde değil, kimsenin tam olarak takip etmediği ortak hatta çıkıyor.",
+    sections: [
+      {
+        h: 'Girişte ışık neden gün içinde kendiliğinden yanıp sönüyor?',
+        p: [
+          "Kısa cevap: genelde ışığı tutan parça merdiven otomatiği, yani zaman rölesidir, ve bu röle yıllar içinde kontak noktalarında yorulur. Düğmeye basıldığında bir süre yanıp sonra otomatik sönmesi gereken ışık, röle yorulunca ya hiç yanmaz ya da süresi dolmadan sönmeye başlar.",
+          "Ümitköy'deki bir sitede giriş holü ışığı gün ortasında bile yanıp sönüyordu; röleyi söküp baktığımızda içindeki kontak yüzeyi kararmıştı. Yeni bir zaman rölesiyle değiştirip merdiven butonlarının hepsini tek tek test ettik, sorun bir daha tekrarlamadı.",
+        ],
+      },
+      {
+        h: "Fotoselli aydınlatma hava kararmadan erken sönüyorsa",
+        p: [
+          "Fotosel, ortam ışığını ölçüp belli bir karanlık seviyesinde devreyi açan küçük bir göz gibi çalışır; yanlış konumlandırılmışsa ya da üzeri kirlenmişse ortamı olduğundan daha aydınlık algılar ve ışığı erken keser. Otopark ve bahçe aydınlatmasında bu sorunu sık görüyoruz.",
+          "Çayyolu'daki bir apartmanda bahçe ışıkları akşam ezanından hemen sonra sönüyordu; fotoselin üzerine yakın bir spot ışığı vuruyormuş, cihaz o parlaklığı gündüz sanıyordu. Fotoseli gölgeli bir noktaya taşıyıp eşik değerini ayarlayınca ışıklar gerçek karanlığa kadar yanmaya başladı.",
+        ],
+      },
+      {
+        h: 'Ortak pano kaçak akım rölesi neden tek bir evden değil, ortak hatlardan atıyor?',
+        p: [
+          "Sitelerde hidrofor, asansör motoru, otopark aydınlatması ve bahçe prizleri çoğu zaman tek bir ortak röle üzerinden beslenir; bunlardan herhangi birinde küçük bir nem kaçağı olsa röle hepsini birden keser ve kaynağı bulmak kat sakinleri için neredeyse imkânsız hale gelir.",
+          "Ümitköy'de bir sitede ortak röle her yağmurdan sonra atıyordu; hidrofor odasının tavanından sızan nem, oradaki bir bağlantı kutusuna ulaşmış. O hattı ayrı bir gruba alıp bağlantı kutusunu suya karşı kapalı bir muhafazaya taşıdığımızda röle bir daha atmadı.",
+        ],
+      },
+      {
+        h: 'Kat lambası düğmesine basınca yanmıyor ama bazen kendiliğinden yanıyor',
+        p: [
+          "Bu tuhaf görünen davranış aslında klasik bir arıza: zaman rölesinin kontağı yapışmış ya da düğmeye giden kablolardan biri gevşemiştir. Kontak yapışırsa ışık komut almadan yanabilir; kablo gevşekse düğme bazen tepki vermez.",
+          "Çayyolu'daki bir apartmanda üçüncü kat düğmesi çalışmıyordu ama ışık geceleri kendi kendine yanıyordu; buat içindeki bağlantıyı açtığımızda kablo ucu klemensten tamamen sıyrılmıştı, yalıtımsız uç zaman zaman gövdeye değip devreyi tetikliyordu. Bağlantıyı yeniden yapıp klemensi sabitleyince ikisi de düzeldi.",
+        ],
+      },
+      {
+        h: 'Apartman yönetimi ortak pano işini nasıl planlamalı?',
+        p: [
+          "Ortak alan işleri kat maliklerinin kararıyla yapıldığı için genelde yönetici ya da site müdürüyle önce ortak panoyu birlikte görüyor, hangi hatların ayrılması gerektiğini ve kabaca maliyeti baştan söylüyoruz; sürpriz çıkmasın diye iş başlamadan net rakam veriyoruz.",
+          "Asansör ve hidrofor gibi kesintisiz kalması gereken hatları en son kesip en önce bağlıyoruz, böylece sakinler işin yapıldığını fark etmeden sadece sonucunu görüyor. Acil bir arıza varsa 0506 254 76 78'den arayıp hangi ortak alanın etkilendiğini söylemeniz yeterli, yanımıza doğru malzemeyi alıp geliyoruz.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Çayyolu'da site girişindeki ışık gün içinde de yanıp sönüyor, neden?", a: 'Genelde merdiven otomatiği denen zaman rölesinin kontakları yorulmuştur. Röleyi değiştirip tüm kat butonlarını test ettiğimizde bu yanıp sönme genelde tamamen bitiyor.' },
+      { q: 'Bahçe ve otopark ışıklarımız akşam erken sönüyor, fotosel mi arızalı?', a: 'Çoğu zaman fotosel arızalı değil, yanlış yere konmuştur; yakındaki bir ışık ortamı aydınlık sanmasına sebep olur. Fotoseli doğru konuma taşıyıp eşiğini ayarlamak genelde yeterli oluyor.' },
+      { q: 'Ortak kaçak akım rölemiz yağmurdan sonra atıyor, kaynağını nasıl bulursunuz?', a: 'Ortak hatları tek tek ayırıp hangisinde nem kaçağı olduğunu ölçüyoruz; genelde hidrofor odası ya da dış mekân bağlantı kutuları ilk bakılacak yerler oluyor.' },
+      { q: 'Kat lambası düğmesi çalışmıyor ama ışık kendiliğinden yanıyor, bu normal mi?', a: 'Normal değil; genelde zaman rölesinin kontağı yapışmış ya da düğme kablosu gevşemiştir. İkisini birlikte kontrol edip kalıcı olarak düzeltiyoruz.' },
+      { q: 'Ortak pano çalışması sırasında site sakinleri elektriksiz mi kalır?', a: 'Hayır, işi önceden planlayıp hangi hattın ne zaman kesileceğini yönetimle birlikte belirliyoruz; asansör ve hidrofor gibi kritik hatları en kısa sürede bağlıyoruz.' },
+    ],
+    related: [
+      { label: 'Yenimahalle Elektrikçi', href: '/hizmet-bolgeleri/yenimahalle' },
+      { label: 'Aydınlatma ve Avize Hizmeti', href: '/hizmetler/aydinlatma-avize' },
+      { label: 'Sigorta ve Pano İşleri', href: '/hizmetler/sigorta-pano' },
+      { label: 'Kaçak Akım Rölesi Neden Atar?', href: '/rehber/kacak-akim-rolesi-neden-atar' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
