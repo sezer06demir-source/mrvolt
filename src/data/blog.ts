@@ -1381,6 +1381,80 @@ export const posts: BlogPost[] = [
       { label: 'Kaçak Akım Rölesi Neden Atar?', href: '/rehber/kacak-akim-rolesi-neden-atar' },
     ],
   },
+  {
+    slug: 'mamak-kacak-akim-rolesi-surekli-atma',
+    title: "Mamak'ta Kaçak Akım Rölesi Sürekli Atıyorsa: Nemden mi, Cihazdan mı?",
+    description:
+      "Mamak'ta röle her yağmurdan sonra mı atıyor, yoksa belli bir cihaz mı suçlu? Abidinpaşa ve Akdere'den sahadan örneklerle sebebini nasıl ayırt ettiğimizi anlatıyoruz. Mr Volt: 0506 254 76 78.",
+    keyword: 'Mamak kaçak akım rölesi',
+    date: '2026-12-25',
+    readingMin: 6,
+    excerpt:
+      "Mamak'taki evlerde kaçak akım rölesinin sürekli atmasının iki büyük sebebi var: nemli bir hat ya da arızalı bir cihaz. Bu ikisini nasıl ayırt ettiğimizi ve doğru röleyi nasıl seçtiğimizi anlatıyoruz.",
+    intro:
+      "Mamak'tan gelen çağrıların önemli bir kısmı aynı cümleyle başlıyor: \"röle kalkıyor, bir türlü nedenini bulamadık.\" Abidinpaşa ve Tuzluçayır tarafındaki daha eski binalarda bu şikâyeti sık duyuyoruz, çünkü rölenin atmasının arkasında genelde iki ayrı kaynak var ve ikisi de birbirine benzer görünüyor: nemli bir hat ya da içten arızalı bir cihaz.",
+    sections: [
+      {
+        h: "Mamak'ta röle neden hep aynı saatte ya da havada atıyor?",
+        p: [
+          "Kaçak akım rölesi, gidip gelen akım arasında en ufak bir fark yakaladığı an devreyi kesen bir koruma parçasıdır; bu fark genelde elektriğin toprağa bir yerden sızmasından kaynaklanır. Atma anı belli bir saate ya da havaya denk geliyorsa, bu rastlantı değil, bir ipucudur.",
+          "Akdere'de bir evde röle hep akşam çamaşır makinesi devreye girince atıyordu; bu bize sorunun genel tesisatta değil, o cihazın kendisinde ya da onu besleyen hatta olduğunu gösterdi. Saat ve durum eşleşmesini sorduğumuzda çoğu zaman suçlu daha ilk ziyarette daralıyor.",
+        ],
+      },
+      {
+        h: 'Nem ile kaçak akım rölesi arasındaki bağlantı nedir?',
+        p: [
+          "Nem, kablonun izolesini ya da bir cihazın içini ıslattığında elektrik normalde takip etmesi gereken yol yerine toprağa doğru sızmaya başlar; röle de tam bunu yakalayıp atar. Kayaş ve Natoyolu tarafındaki bazı evlerde dış duvara yakın prizlerin arkasında nem birikmiş olduğunu, sıva kurusa da kablo kanalının içinin kurumadığını görüyoruz.",
+          "Yağmurdan birkaç gün sonra atan bir röle bize neredeyse her zaman dış cepheye yakın bir hattı işaret ediyor. Böyle durumlarda hattı açıp nem giren noktayı bulmadan sadece röleyi değiştirmek geçici bir rahatlama olur, sorun birkaç hafta sonra geri döner.",
+        ],
+      },
+      {
+        h: 'Hangi cihazlar röleyi en çok attırır?',
+        p: [
+          "İçinde su ve ısıtma bir arada olan cihazlar en riskli gruptur: şofben, çamaşır makinesi, bulaşık makinesi ve elektrikli su ısıtıcı. Bu cihazların rezistansı ya da motoru zamanla nem alıp içten kaçak yapmaya başlayabilir; dışarıdan bakınca cihaz hâlâ normal çalışıyor gibi görünür.",
+          "Gülveren'de bir mutfakta bulaşık makinesi fişe takılı kalınca röle her seferinde atıyordu, makine çalışmasa bile; cihazı prizden çektiğimizde atma durdu. Bu basit test -cihazı tek tek çekip denemek- suçluyu bulmanın en hızlı yoludur ve biz de ilk ziyarette genelde bunu yapıyoruz.",
+        ],
+      },
+      {
+        h: 'Röle sürekli atınca onu söktürmek ya da iptal ettirmek doğru mu?',
+        p: [
+          "Hayır, kesinlikle değil. Röle atıyorsa bir yerde gerçek bir kaçak var demektir ve onu devre dışı bırakmak sorunu çözmez, sadece koruma olmadan yaşamaya başlarsınız. Tuzluçayır'da bir dairede röleyi kendileri sökmüş, sonra bir cihazın gövdesine dokunan biri hafif elektrik çarpması yaşamıştı.",
+          "Doğru yaklaşım, röleyi yerinde bırakıp hangi hattın ya da cihazın kaçak yaptığını bulmaktır. Bazen bu bir saat, bazen yarım gün sürer ama sonunda ev hem güvenli hem de rölesiz dolaşmak zorunda kalmadan normal hayatına döner.",
+        ],
+      },
+      {
+        h: 'Mamak’ta doğru röle seçimi ve kurulumu nasıl yapılır?',
+        p: [
+          "Konutlarda standart eşik 30 miliamperdir ve bu değer, insan vücudu için tehlikeli sayılan akımın altında tutulacak şekilde belirlenmiştir. Evin yaşına ve cihaz çeşidine göre Tip A ya da Tip AC röle arasında doğru seçimi yapmak da en az eşik değeri kadar önemlidir.",
+          "Abidinpaşa'da yaptığımız bir kurulumda eski panoda hiç röle yoktu; hattı ayırdık, nemli bir priz hattını düzelttik ve uygun röleyi takıp test butonuyla birlikte gösterdik. Kurulumdan sonra ayda bir o test butonuna basmanızı öneriyoruz; röle gerçekten koruma sağlıyor mu diye bunu kontrol etmenin tek yolu bu.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Mamak'ta röle her yağmurdan birkaç gün sonra atıyor, bu normal mi?",
+        a: 'Normal değil ama sık görülen bir durum; genelde dış cepheye yakın bir hatta ya da priz arkasına nem sızdığını gösterir. Hattı açıp nem giren noktayı bulmadan sorun kalıcı çözülmez.',
+      },
+      {
+        q: 'Röleyi söktürsem veya devre dışı bıraksam sorun biter mi?',
+        a: 'Biter gibi görünür ama aslında ortadaki kaçağı gizlemiş olursunuz ve koruma olmadan yaşarsınız. Doğrusu röleyi bırakıp attıran hattı ya da cihazı bulmaktır.',
+      },
+      {
+        q: 'Hangi cihazlar kaçak akım rölesini en çok attırır?',
+        a: 'En çok su ve ısıtmanın bir arada olduğu cihazlar: şofben, çamaşır makinesi, bulaşık makinesi ve su ısıtıcı. Cihazı prizden çekip deneyerek suçluyu hızlıca daraltabiliyoruz.',
+      },
+      {
+        q: 'Evimde hiç kaçak akım rölesi yok, Mamak’ta kurulum yapıyor musunuz?',
+        a: 'Yapıyoruz; panonuzu ve hat durumunu yerinde görüp evin yaşına uygun 30 mA’lik röleyi kuruyor, test butonunu da göstererek teslim ediyoruz.',
+      },
+    ],
+    related: [
+      { label: 'Mamak Elektrikçi', href: '/hizmet-bolgeleri/mamak' },
+      { label: 'Kaçak Akım Rölesi İşleri', href: '/hizmetler/kacak-akim-rolesi' },
+      { label: 'Kaçak Akım Rölesi Neden Atar?', href: '/rehber/kacak-akim-rolesi-neden-atar' },
+      { label: "Mamak'ta Şerit LED ve Spot Aydınlatma", href: '/rehber/serit-led-spot-aydinlatma-mamak' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
